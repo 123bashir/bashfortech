@@ -1,0 +1,261 @@
+{
+  "locales": {
+    "en": {
+      "title": "Experience",
+      "title_long_prefix": "Summary of my",
+      "title_long": "**Work** Experience"
+    },
+    "ha": {
+      "title": "Gwagwarmaya",
+      "title_long_prefix": "Kadan Daga cikin",
+      "title_long": "Gogewa ad **Gwagwarmaya**"
+    },
+    "fr": {
+      "title": "الخبرة",
+      "title_long_prefix": "ملخص",
+      "title_long": "الخبرة **المهنية**"
+    }
+  },
+  "articles": [
+    {
+      "id": "work",
+      "component": "ArticleTimeline",
+      "config": {},
+      "locales": {},
+      "items": [
+        {
+          "icon": {
+            "img": null,
+            "fa": "fa-solid fa-hospital-user",
+            "faColors": {
+              "bg": "#111",
+              "fill": "#E33"
+            }
+          },
+          "dates": {
+            "start": "2022",
+            "end": "now"
+          },
+          "locales": {
+            "en": {
+              "title": "**Senior Backend** Developer",
+              "info": "Shahuci Global Resources.",
+              "text": "<p>Leading a team of developers to design and implement backend solutions for Hospital services In Kano Nigeria, with a focus on:</p> <ul><li>Security</li><li>Scalability to handle Thousand of users Within And Outside Kano</li><li>Developing RESTful APIs</li><li>Optimizing database performance with MySql</li><li>Building services with React-Native, Express, and React + Vite</li></ul> <p class='mt-3'>Together, we ensure E-Health backend infrastructure in Kano stays robust and efficient.</p>",
+              "tags": [
+                "React-Native",
+                "React + Vite",
+                "MySQL",
+                "RESTful APIs",
+                "Express"
+              ]
+            },
+            "ha": {
+              "title": "Injiniyan **Backend Kwararre**",
+              "info": "Kamfanin Shahuci Global.",
+              "text": "<p>Nazama Daya Dagacikin Wanda Muka Magancen Matsalar da ake fuskanta acikin asibitan kano kamar su murtala special hospital,abubakar imam  tahanyar samarda softwares masu:</p> <ul><li>Tsaro</li><li>Girman Dazata Iya Daukar A Kalla Asibitocin kano Sama 1000</li><li>Fasahar APIs RESTful</li><li>Ajiye Bayanan Marasa Lafiya A MySql</li><li>Mun yi Amfani Da React-Native,React+Vite,Express</li></ul> <p class='mt-3'>Mun Tabbatar Da Walwalar marasa lafiya nakano Ta Hanyar Fasahar Zamani.</p>",
+              "tags": [
+                "React-Native",
+                "React + Vite",
+                "MySQL",
+                "RESTful APIs",
+                "Express"
+              ]
+            },
+            "fr": {
+              "title": "مطور **خلفية أول**",
+              "info": "شاحوتشي جلوبال ريسورسز (Shahuci Global Resources).",
+              "text": "<p>قيادة فريق من المطورين لتصميم وتنفيذ حلول الخلفية لخدمات المستشفيات في كانو، نيجيريا، مع التركيز على:</p> <ul><li>الأمان (Security)</li><li>قابلية التوسع للتعامل مع آلاف المستخدمين داخل وخارج كانو</li><li>تطوير واجهات برمجة التطبيقات (RESTful APIs)</li><li>تحسين أداء قواعد البيانات باستخدام MySQL</li><li>بناء الخدمات باستخدام React-Native و Express و React + Vite</li></ul> <p class='mt-3'>معًا، نضمن بقاء البنية التحتية لخدمات الصحة الإلكترونية في كانو قوية وفعالة.</p>",
+              "tags": [
+                "React-Native",
+                "React + Vite",
+                "MySQL",
+                "RESTful APIs",
+                "Express"
+              ]
+            }
+          }
+        },
+        {
+          "icon": {
+            "img": null,
+            "fa": "fa-solid fa-truck-fast",
+            "faColors": {
+              "bg": "#000000",
+              "fill": "#FFD700"
+            }
+          },
+          "dates": {
+            "start": "03/01/2023",
+            "end": "06/01/2024"
+          },
+          "locales": {
+            "en": {
+              "title": "**Backend** Developer",
+              "info": "Alaro Transport And Shipping Company Kano",
+              "text": "Developed and maintained scalable backend systems for Alaro which is a service for Shipping And Transport Of Imported Goods Between Lagos---Kano And Vice Versa  , optimizing database performance and implementing RESTful APIs to improve application functionality.",
+              "tags": [
+                "PostgreSQL",
+                "MySQL",
+                "Express"
+              ]
+            },
+            "ha": {
+              "title": "Injiniyan **Backend **",
+              "info": "Kamfanin Alaro na Zirga Zirga",
+              "text": "Nagina Backend Na Alaro ,Wanda Kamfanine dayake Bayarada Manyan Motoci Ga Yankasuwa Doimn Safarar Kaya Daga Lagos Zuwa Kano.",
+              "tags": [
+                "PostgreSQL",
+                "MySQL",
+                "Express"
+              ]
+            },
+            "fr": {
+              "title": "مطور **خلفية**",
+              "info": "شركة ألارو للنقل والشحن كانو (Alaro Transport And Shipping Company Kano)",
+              "text": "طورت وصيانت أنظمة خلفية قابلة للتوسع لشركة ألارو، وهي خدمة شحن ونقل البضائع المستوردة بين لاغوس وكانو والعكس، مع تحسين أداء قاعدة البيانات وتنفيذ واجهات برمجة التطبيقات (RESTful APIs) لتحسين وظائف التطبيق.",
+              "tags": [
+                "PostgreSQL",
+                "MySQL",
+                "Express"
+              ]
+            }
+          }
+        },
+        {
+          "icon": {
+            "img": null,
+            "fa": "fa-solid fa-map-location-dot",
+            "faColors": {
+              "bg": "#4CAF50",
+              "fill": "#FFF"
+            }
+          },
+          "dates": {
+            "start": "06/01/2024",
+            "end": "(In View...)"
+          },
+          "locales": {
+            "en": {
+              "title": "**Full-Stack** Engineer",
+              "info": "Kano Geographic Information System KANGIS",
+              "text": "Worked on  the GIS  by Designing And Developing  both frontend and backend technologies to ensure seamless functionality Including Mobile Apps.",
+              "tags": [
+                "React-Native",
+                "React + Vite",
+                "Express.js",
+                "MySQL",
+                "REST"
+              ]
+            },
+            "ha": {
+              "title": "Injiniyan **Na uara Naduka**",
+              "info": "Hukumar Kulada Bayanai Ta Jihar Kano",
+              "text": " Nakera Feji Na Hukumar KANGIS  ,Wanda Hukumace ta kulada bayanai ta jihar kano A Arewacin Nigeria.",
+              "tags": null
+            },
+            "fr": {
+              "title": "مهندس **متكامل (Full-Stack)**",
+              "info": "نظام معلومات كانو الجغرافي (KANGIS)",
+              "text": "عملت على نظام المعلومات الجغرافية (GIS) عن طريق تصميم وتطوير تقنيات الواجهة الأمامية والخلفية لضمان وظائف سلسة، بما في ذلك تطبيقات الهاتف المحمول.",
+              "tags": [
+                "React-Native",
+                "React + Vite",
+                "Express.js",
+                "MySQL",
+                "REST"
+              ]
+            }
+          }
+        },
+        {
+          "icon": {
+            "img": null,
+            "fa": "fa-solid fa-mobile-screen-button",
+            "faColors": {
+              "bg": "#4A148C",
+              "fill": "#FFF"
+            }
+          },
+          "dates": {
+            "start": "06/01/2024",
+            "end": "02/01/2025"
+          },
+          "locales": {
+            "en": {
+              "title": "**Full-Stack** Engineer",
+              "info": "Mufaldatasub VTU Company",
+              "text": "Worked on  the Mufaldatasub From Scratch  by Designing And Developing  both frontend and backend technologies to ensure seamless functionality Including Mobile Apps.",
+              "tags": [
+                "React-Native",
+                "React + Vite",
+                "Express.js",
+                "MySQL",
+                "REST"
+              ]
+            },
+            "ha": {
+              "title": "Injiniyan **Na uara Naduka**",
+              "info": "Mufaldatasub VTU Kamfanin Saida Data da Kati",
+              "text": " Nakera Komai Na Kamfanin Mufaldatasub Tundaga Farko ,Wanda Kamfanine na saida data da kati A Arewacin Nigeria.",
+              "tags": null
+            },
+            "fr": {
+              "title": "مهندس **متكامل (Full-Stack)**",
+              "info": "شركة مفالديتاسوب لخدمات (VTU)",
+              "text": "عملت على نظام مفالديتاسوب من الصفر عن طريق تصميم وتطوير تقنيات الواجهة الأمامية والخلفية لضمان وظائف سلسة، بما في ذلك تطبيقات الهاتف المحمول.",
+              "tags": [
+                "React-Native",
+                "React + Vite",
+                "Express.js",
+                "MySQL",
+                "REST"
+              ]
+            }
+          }
+        },
+        {
+          "icon": {
+            "img": null,
+            "fa": "fa-solid fa-graduation-cap",
+            "faColors": {
+              "bg": "#000",
+              "fill": "#007BFF"
+            }
+          },
+          "dates": {
+            "start": "2024",
+            "end": "now"
+          },
+          "locales": {
+            "en": {
+              "title": "**Tech** Director",
+              "info": "NACOS NORTHWEST CHAPTER.",
+              "text": "Contributed to the development of robust backend systems for NACOS Platform,Which E-Learning Platform For Higher  Institue In And Outside Kano.",
+              "tags": [
+                "Flutter",
+                "Express",
+                "MySQL"
+              ]
+            },
+            "ha": {
+              "title": "Daraktan **Fasaha**",
+              "info": "Kungiyar NACOS reshen Northwest.",
+              "text": "Nasamu Mukamin Tech Director A Northwest Natemaka Wajen Kera Backend na manhajar koyarda dalibai na manyan Makarantun kano da kewaye.",
+              "tags": null
+            },
+            "fr": {
+              "title": "مدير **التقنية**",
+              "info": "فرع NACOS الشمال الغربي.",
+              "text": "ساهمت في تطوير أنظمة خلفية قوية لمنصة NACOS، وهي منصة للتعلم الإلكتروني للمؤسسات العليا داخل وخارج كانو.",
+              "tags": [
+                "Flutter",
+                "Express",
+                "MySQL"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

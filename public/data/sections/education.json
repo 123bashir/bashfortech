@@ -1,0 +1,127 @@
+{
+  "locales": {
+    "en": {
+      "title": "Education",
+      "title_long_prefix": "This is my",
+      "title_long": "**Educational** Background"
+    },
+    "ha": {
+      "title": "Makarantun Danayi",
+      "title_long_prefix": "Wannan Shine ",
+      "title_long": "**Tarihin** Karatuna"
+    },
+    "fr": {
+      "title": "التعليم",
+      "title_long_prefix": "هذا هو",
+      "title_long": "الخلفية **التعليمية**"
+    }
+  },
+
+  "articles": [
+    {
+      "id": "academic",
+      "component": "ArticleTimeline",
+      "items": [
+        {
+          "icon": { "img": "images/pictures/gtc.jpeg" },
+          "dates": { "start": "2017", "end": "2020" },
+          "locales": {
+            "en": {
+              "title": "**SSCE Certificate** in Mechanical Engineering",
+              "info": "Government Technical College, Kano",
+              "text": "Earned an SSCE Certificate in Mechanical Engineering, focusing on Lathe Machine Operation, IT basics, and mechanical engineering principles. This was where my career path shifted from medicine to technology.",
+              "tags": ["Mechanical Engineering", "IT Basics"]
+            },
+            "ha": {
+              "title": "**Satifiket na SSCE** a Mechanical Engineering",
+              "info": "Government Technical College, Kano",
+              "text": "Nan Allah ya canza rayuwata daga son zama likita zuwa fannin fasaha da injiniya.",
+              "tags": ["Mechanical Engineering"]
+            },
+            "fr": {
+              "title": "**شهادة SSCE** في الهندسة الميكانيكية",
+              "info": "Government Technical College, Kano",
+              "text": "حصلت على شهادة SSCE في الهندسة الميكانيكية، مع التركيز على تشغيل المخرطة، أساسيات تقنية المعلومات، ومبادئ الهندسة الميكانيكية. هنا تغير مساري من الطب إلى التقنية.",
+              "tags": ["الهندسة الميكانيكية", "أساسيات الحاسوب"]
+            }
+          }
+        },
+
+        {
+          "icon": { "img": "images/pictures/kuka.jpeg" },
+          "dates": { "start": "2014", "end": "2017" },
+          "locales": {
+            "en": {
+              "title": "Primary and JSS **Certificates**",
+              "info": "Kuka Special Primary School & Agric Academy Yalwa Rano (Boarding)",
+              "text": "Completed primary and junior secondary school, consistently taking first position. Developed strong study habits and competitive spirit.",
+              "tags": ["1st Position", "Focus", "Discipline"]
+            },
+            "ha": {
+              "title": "Takardun **Primary da JSS**",
+              "info": "Kuka Special & Agric Academy Rano (Boarding)",
+              "text": "Nayi karatun primary da JSS inda kullum nake samun matsayi na farko har na kammala.",
+              "tags": ["Matsayi Na Farko", "Dagewa"]
+            },
+            "fr": {
+              "title": "شهادات **الابتدائية والمتوسطة**",
+              "info": "Kuka Special & Agric Academy, Rano",
+              "text": "أكملت الدراسة الابتدائية والمتوسطة محققًا المركز الأول باستمرار، مما ساعدني على بناء عادات دراسية قوية وروح تنافسية.",
+              "tags": ["الانضباط", "المركز الأول"]
+            }
+          }
+        },
+
+        {
+          "icon": { "img": "images/pictures/cas.png" },
+          "dates": { "start": "2021", "end": "2022" },
+          "locales": {
+            "en": {
+              "title": "**IJMB** in Maths, Physics, Chemistry",
+              "info": "College of Arts and Sciences, Kano (CAS)",
+              "text": "Completed a one-year IJMB program in Maths, Physics, and Chemistry. Learned advanced statistics, university-level calculus, and coordinate geometry. CAS Kano boosted my confidence for university-level challenges.",
+              "tags": ["Maths", "Physics", "Chemistry"]
+            },
+            "ha": {
+              "title": "**IJMB** a Maths, Physics, Chemistry",
+              "info": "CAS Kano, Airport Road",
+              "text": "Shekara ɗaya a CAS inda nayi karatu a fannonin Maths, Physics da Chemistry. Wannan ya kara min kwarin guiwa don karatun jami'a.",
+              "tags": ["Maths", "Physics"]
+            },
+            "fr": {
+              "title": "**IJMB** في الرياضيات، الفيزياء، الكيمياء",
+              "info": "CAS Kano",
+              "text": "أكملت برنامج IJMB لمدة عام في الرياضيات، الفيزياء والكيمياء، حيث درست الإحصاء المتقدم، حساب التفاضل والتكامل الجامعي والهندسة التحليلية.",
+              "tags": ["الرياضيات", "الفيزياء", "الكيمياء"]
+            }
+          }
+        },
+
+        {
+          "icon": { "img": "images/pictures/nwu.jpeg" },
+          "dates": { "start": "2022", "end": "Present" },
+          "locales": {
+            "en": {
+              "title": "**BSc** in Computer Science",
+              "info": "Northwest University Kano, Nigeria",
+              "text": "Currently pursuing a BSc with a focus on Full Stack Development, Networking, and AI research. Interests include mobile app development and creating novel algorithms for image recognition.",
+              "tags": ["Full Stack", "AI", "Mobile Apps"]
+            },
+            "ha": {
+              "title": "**Digiri na Farko** a Computer Science",
+              "info": "Northwest University Kano",
+              "text": "Ina karatun digiri na farko a Computer Science inda nake mayar da hankali akan Full Stack Development, Networking da AI.",
+              "tags": ["Full Stack", "AI"]
+            },
+            "fr": {
+              "title": "**بكالوريوس** في علوم الحاسوب",
+              "info": "Northwest University Kano",
+              "text": "أدرس حاليًا بكالوريوس في علوم الحاسوب مع تركيز على تطوير الويب الشامل، الشبكات وأبحاث الذكاء الاصطناعي. من اهتماماتي تطوير تطبيقات الهواتف وابتكار خوارزميات جديدة للتعرف على الصور.",
+              "tags": ["Full Stack", "الذكاء الاصطناعي", "تطبيقات الهواتف"]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+    "locales": {
+        "en": {
+            "title": "Life recently",
+            "title_menu": "Updates",
+            "title_long_prefix": "Take a look at my",
+            "title_long": "Recent **Updates**"
+        },
+
+        "es": {
+            "title": "Rayuwar Yanzu..",
+            "title_menu": "Bayanai",
+            "title_long_prefix": "Kalli",
+            "title_long": "Bayanai **NaYanzu**"
+        },
+
+        "fr": {
+            "title": "الحياة مؤخراً",
+            "title_menu": "التحديثات",
+            "title_long_prefix": "ألقِ نظرة على",
+            "title_long": "**آخر التحديثات**"
+        }
+    },
+
+    "articles": [
+        {
+            "id": "fun_facts",
+            "component": "ArticleServices",
+            "config": {},
+            "locales": {},
+
+            "items": [
+                {
+                    "icon": {
+                        "img": null,
+                        "fa": "fa-solid fa-tablet-screen-button",
+                        "faColors": null
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "03",
+                            "info": "Apps published"
+                        },
+                        "es": {
+                            "title": "03",
+                            "info": "Manhajojina"
+                        },
+                        "fr": {
+                            "title": "03",
+                            "info": "التطبيقات المنشورة"
+                        }
+                    }
+                },
+                {
+                    "icon": {
+                        "img": null,
+                        "fa": "fa-solid fa-star",
+                        "faColors": null
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "60+",
+                            "info": "Stars on GitHub"
+                        },
+                        "es": {
+                            "title": "60+",
+                            "info": " Taurari a GitHub"
+                        },
+                        "fr": {
+                            "title": "60+",
+                            "info": "نجوم على GitHub"
+                        }
+                    }
+                },
+                {
+                    "icon": {
+                        "img": null,
+                        "fa": "fa-solid fa-globe",
+                        "faColors": null
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "01",
+                            "info": "Countries visited"
+                        },
+                        "es": {
+                            "title": "01",
+                            "info": "Kasashen Danaje"
+                        },
+                        "fr": {
+                            "title": "01",
+                            "info": "الدول التي تمت زيارتها"
+                        }
+                    }
+                },
+                {
+                    "icon": {
+                        "img": null,
+                        "fa": "fa-solid fa-diagram-project",
+                        "faColors": null
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "07",
+                            "info": "Open-source projects"
+                        },
+                        "es": {
+                            "title": "07",
+                            "info": "Aiyuka Na kaitsaye"
+                        },
+                        "fr": {
+                            "title": "07",
+                            "info": "مشاريع مفتوحة المصدر"
+                        }
+                    }
+                },
+                {
+                    "icon": {
+                        "img": null,
+                        "fa": "fa-solid fa-coffee",
+                        "faColors": null
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "20,000",
+                            "info": "Coffees consumed"
+                        },
+                        "es": {
+                            "title": "20,000",
+                            "info": "Cafés consumidos"
+                        },
+                        "fr": {
+                            "title": "20,000",
+                            "info": "أكواب قهوة"
+                        }
+                    }
+                }
+
+            ]
+        },
+
+        {
+            "id": "updates",
+            "component": "ArticleThread",
+            "config": {},
+            "locales": {
+                "en": { "title": "Quick **Facts**" },
+                "es": { "title": "Bayanai dake **Nakusa**" },
+                "fr": { "title": "**حقائق** سريعة" }
+            },
+
+            "items": [
+                {
+                    "dates": {
+                        "start": "09/01/2022",
+                        "end": null
+                    },
+                    "links": [],
+                    "locales": {
+                        "en": {
+                            "title": "Relocated to **Qatar!**",
+                            "text": "Successfully transitioned to California to explore new career opportunities in the tech industry, leveraging the vibrant local ecosystem to enhance my professional growth."
+                        },
+                        "es": {
+                            "title": "Shirye Shiryen Tafiya**Qatar!**",
+                            "text": "Shirye Shiryen Tafiya Qatar Domin Samun Ilimi da gogewa akan harkar fasaha ta Computer."
+                        },
+                        "fr": {
+                            "title": "الانتقال إلى **قطر!**",
+                            "text": "انتقلت بنجاح إلى كاليفورنيا لاستكشاف فرص وظيفية جديدة في مجال التقنية، مستفيداً من المنظومة المحلية الحيوية لتعزيز نموي المهني."
+                        }
+                    }
+                },
+
+                {
+                    "dates": {
+                        "start": "05/12/2023",
+                        "end": null
+                    },
+                    "links": [
+                        {"string": "see_more", "href": "https://youtube.com"}
+                    ],
+                    "locales": {
+                        "en": {
+                            "title": "Started my own **YouTube channel**!",
+                            "text": "Launched a YouTube channel focused on programming tutorials, sharing insights and techniques on various technologies, and engaging with a community of aspiring developers."
+                        },
+                        "es": {
+                            "title": " Na Fara Daura Video **A YouTube!**",
+                            "text": "Nabude youtube channel domin koyarda yan uwa akan harkar coding."
+                        },
+                        "fr": {
+                            "title": "بدأت **قناتي على يوتيوب**!",
+                            "text": "أطلقت قناة على يوتيوب تركز على شروحات البرمجة، ومشاركة الأفكار والتقنيات حول تقنيات متعددة، والتفاعل مع مجتمع من المطورين الطموحين."
+                        }
+                    }
+                },
+
+                {
+                    "dates": {
+                        "start": "11/05/2024",
+                        "end": null
+                    },
+                    "links": [],
+                    "locales": {
+                        "en": {
+                            "title": "Working on a new **Cross-Platform project**!",
+                            "text": "Currently developing a mobile and web application that integrates innovative features and user-friendly design, aimed to solve problem within muslim ummah."
+                        },
+                        "es": {
+                            "title": "Ina Aiki Akan**Manhaja me karfi**!",
+                            "text": "yanzu haka ina aiki akan fasahar dazata magance matsalolin alummar musulmai gabadaya."
+                        },
+                        "fr": {
+                            "title": "أعمل على **مشروع متعدد المنصات** جديد!",
+                            "text": "أقوم حالياً بتطوير تطبيق للهاتف والويب يدمج ميزات مبتكرة وتصميماً سهلاً للاستخدام، ويهدف إلى حل مشكلات داخل أمة المسلمين."
+                        }
+                    }
+                },
+
+                {
+                    "dates": {
+                        "start": "12/12/2024",
+                        "end": null
+                    },
+                    "links": [
+                        { "string": "see_more", "href": "https://ryanbalieiro.github.io/react-portfolio-template/" }
+                    ],
+                    "locales": {
+                        "en": {
+                            "title": "Launched my **personal website**!",
+                            "text": "Created a personal website to showcase my projects, share my journey in programming, and provide resources for fellow developers."
+                        },
+                        "es": {
+                            "title": "Nabude ***Shafina na karan kaina*!",
+                            "text": "Na dora shafina na kaitsaye domin bada tarihina da fasha akan coding."
+                        },
+                        "fr": {
+                            "title": "أطلقت **موقعي الشخصي**!",
+                            "text": "أنشأت موقعاً شخصياً لعرض مشاريعي، ومشاركة رحلتي في البرمجة، وتقديم موارد للمطورين الآخرين."
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}
