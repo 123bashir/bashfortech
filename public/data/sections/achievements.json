@@ -6,14 +6,12 @@
             "title_long_prefix": "Here are my",
             "title_long": "Career **Achievements**"
         },
-
         "es": {
             "title": "Abubuwan Dana Cimma A Rayuwa",
             "title_menu": "Burukuna Dana Cimma",
             "title_long_prefix": "Wayannan Sune Burikana Dana Cimma A Rayuwa",
             "title_long": "**Burikana Danake Alfahari "
         },
-
         "fr": {
             "title": "الجوائز",
             "title_menu": "الإنجازات",
@@ -21,222 +19,194 @@
             "title_long": "إنجازاتي المهنية **"
         }
     },
-
     "articles": [
         {
-            "id": "certifications",
-            "component": "ArticleCards",
+            "id": "achievements_list",
+            "component": "ArticlePortfolio",
             "config": {},
             "locales": {
-                "en": { "title": "Certifications" },
-                "es": { "title": "Takardun Girmamawa" },
-                "fr": { "title": "الشهادات" }
+                "en": {
+                    "title": "Achievements"
+                },
+                "es": {
+                    "title": "Nasarori"
+                },
+                "fr": {
+                    "title": "الإنجازات"
+                }
             },
-
-            "items": [
+            "categories": [
                 {
-                    "icon": {
-                        "img": null,
-                        "fa": "fa-solid fa-life-ring",
-                        "faColors": {"bg": "#326CE5", "fill": "#EEE"}
-                    },
-                    "dates": {
-                        "start": "12/01/2020",
-                        "end": null
-                    },
-                    "links": [
-                        { "string": "see_certification", "href": "https://www.linuxfoundation.org/" }
-                    ],
+                    "id": "main",
                     "locales": {
                         "en": {
-                            "title": "Qur anic  **Memorization**",
-                            "text": "At Tarbiyyatul Aulad Fagge D1"
+                            "singular": "Achievement",
+                            "plural": "Achievements"
                         },
                         "es": {
-                            "text": "A Makarantart Tarbiyyatul Aulad"
+                            "singular": "Nasara",
+                            "plural": "Nasarori"
                         },
                         "fr": {
-                            "text": "تحفيظ القرآن الكريم – مدرسة تربية الأولاد، فاجي D1"
-                        }
-                    }
-                },
-                {
-                    "icon": {
-                        "img": null,
-                        "fa": "fa-brands fa-aws",
-                        "faColors": {"bg": "#FFD700", "fill": "#111"}
-                    },
-                    "dates": {
-                        "start": "05/05/2021",
-                        "end": null
-                    },
-                    "links": [
-                        { "string": "see_certification", "href": "https://www.aws.com/" }
-                    ],
-                    "locales": {
-                        "en": {
-                            "title": "**Qur Anic** Memorization",
-                            "text": "Qur anic memorization at thimarul qur an fagge"
-                        },
-                        "es": {
-                            "text": "Samun baiwar haddace qur ani mai girma a thimarul qur an"
-                        },
-                        "fr": {
-                            "text": "تحفيظ القرآن الكريم في مدرسة ثمار القرآن فاجي"
-                        }
-                    }
-                },
-                {
-                    "icon": {
-                        "img": null,
-                        "fa": "fa-brands fa-java",
-                        "faColors": {"bg": "#007396", "fill": "#EEE"}
-                    },
-                    "dates": {
-                        "start": "05/05/2022",
-                        "end": null
-                    },
-                    "links": [
-                        { "string": "see_certification", "href": "https://www.oracle.com/" }
-                    ],
-                    "locales": {
-                        "en": {
-                            "title": "**KASITDA HEAT HACKATHON**",
-                            "text": "Team Lead Presenting E-Learning Platform"
-                        },
-                        "es": {
-                            "text": "Jagora a gasar computer ta kasitda"
-                        },
-                        "fr": {
-                            "text": "قائد الفريق في مسابقة كاسيتدا هاكاثون – عرض منصة التعليم الإلكتروني"
-                        }
-                    }
-                },
-                {
-                    "icon": {
-                        "img": null,
-                        "fa": "fa-solid fa-database",
-                        "faColors": {"bg": "#47A248", "fill": "#EEE"}
-                    },
-                    "dates": {
-                        "start": "08/15/2023",
-                        "end": null
-                    },
-                    "links": [
-                        { "string": "see_certification", "href": "https://www.mongodb.com/" }
-                    ],
-                    "locales": {
-                        "en": {
-                            "title": "**Simple**Learning",
-                            "text": "Express Certified Developer"
-                        },
-                        "es": {
-                            "text": "kwararren injiniya a fasahar Express"
-                        },
-                        "fr": {
-                            "text": "مطور معتمد في Express"
+                            "singular": "إنجاز",
+                            "plural": "إنجازات"
                         }
                     }
                 }
-            ]
-        },
-
-        {
-            "id": "awards",
-            "component": "ArticleThread",
-            "config": {},
-            "locales": {
-                "en": { "title": "Awards" },
-                "es": { "title": "Karramawa" },
-                "fr": { "title": "الجوائز" }
-            },
-
+            ],
             "items": [
                 {
-                    "dates": { "start": "09/01/2019", "end": null },
+                    "categoryId": "main",
+                    "icon": {
+                        "img": null,
+                        "fa": "fa-solid fa-layer-group",
+                        "faColors": {
+                            "bg": "#333",
+                            "fill": "#00d4ff"
+                        }
+                    },
                     "links": [],
+                    "media": {
+                        "youtubeVideo": null,
+                        "screenshots": {
+                            "aspectRatio": "16:9",
+                            "images": [
+                                "images/pictures/n1.jpg",
+                                "images/pictures/n2.jpg",
+                                "images/pictures/n3.jpg"
+                            ]
+                        }
+                    },
                     "locales": {
                         "en": {
-                            "title": "**Best SIWES Project** – Backend Optimization",
-                            "info": "NORTHWEST UNIVERSITY KANO",
-                            "text": "Recognized for innovative work on optimizing backend systems for KANGIS, achieving significant performance improvements."
+                            "title": "Full Stack Developer",
+                            "text": "Expertise in building scalable web applications using <b>React</b>, <b>Node.js</b>, and modern cloud infrastructures.",
+                            "tags": [
+                                "Full Stack",
+                                "Web Dev",
+                                "React"
+                            ]
                         },
                         "es": {
-                            "title": "**NADAYA A SIWES** – TA fasahar Backend",
-                            "info": "JAMI AR NORTHWEST TA KANO",
-                            "text": "Tahanyar magance matsalar KANGIS ,INDA nayi SIWES."
+                            "title": "Kwararren Full Stack",
+                            "text": "Kwarewa wajen gina manhajojin yanar gizo masu inganci ta amfani da <b>React</b> da <b>Node.js</b>.",
+                            "tags": [
+                                "Full Stack",
+                                "Web Dev",
+                                "React"
+                            ]
                         },
                         "fr": {
-                            "title": "**أفضل مشروع تدريب صناعي (SIWES)** – تحسين الأنظمة الخلفية",
-                            "info": "جامعة شمال الغرب كانو",
-                            "text": "تم تكريمه على عمله المبتكر في تحسين أنظمة الـ Backend الخاصة بـ KANGIS مما أدى إلى تحسينات كبيرة في الأداء."
+                            "title": "مطور متكامل",
+                            "text": "خبرة في بناء تطبيقات ويب قابلة للتوسع باستخدام <b>React</b> و <b>Node.js</b> والبنى التحتية السحابية الحديثة.",
+                            "tags": [
+                                "مكدس كامل",
+                                "تطوير ويب",
+                                "React"
+                            ]
                         }
                     }
                 },
                 {
-                    "dates": { "start": "05/01/2020", "end": null },
-                    "links": [
-                        { "string": "more_info", "href": "https://github.com/torvalds/linux" }
-                    ],
-                    "locales": {
-                        "en": {
-                            "title": "**BEST TECH DIRECTOR** – NACOS NWU CHAPTER",
-                            "info": "NACOS",
-                            "text": "Awarded for the best tech director ever in the history of nacos nwu chapter ."
-                        },
-                        "es": {
-                            "title": "**BABBAN TECH DIRECTOR** – NACOS NWU CHAPTER",
-                            "info": "NACOS",
-                            "text": "Samun kyautar tech director nadaban a nacos ta nwu."
-                        },
-                        "fr": {
-                            "title": "**أفضل مدير تقني** – فرع NACOS NWU",
-                            "info": "NACOS",
-                            "text": "حصل على جائزة أفضل مدير تقني في تاريخ فرع NACOS بجامعة NWU."
+                    "categoryId": "main",
+                    "icon": {
+                        "img": null,
+                        "fa": "fa-solid fa-brain",
+                        "faColors": {
+                            "bg": "#333",
+                            "fill": "#ff00d4"
                         }
-                    }
-                },
-                {
-                    "dates": { "start": "11/01/2021", "end": null },
+                    },
                     "links": [],
+                    "media": {
+                        "youtubeVideo": null,
+                        "screenshots": {
+                            "aspectRatio": "16:9",
+                            "images": [
+                                "images/pictures/m1.jpg",
+                                "images/pictures/m2.jpg",
+                                "images/pictures/m3.jpg"
+                            ]
+                        }
+                    },
                     "locales": {
                         "en": {
-                            "title": "**DIGITAL KANO** – Best presenter in the Dk Conference",
-                            "info": "Dk Developer Conference",
-                            "text": "Secured Best place for Digital Kano Conference ."
+                            "title": "Machine Learning Expert",
+                            "text": "Specialized in developing <b>AI models</b> and data-driven solutions for complex problems using Python.",
+                            "tags": [
+                                "AI",
+                                "Machine Learning",
+                                "Data"
+                            ]
                         },
                         "es": {
-                            "title": "**Taron Digital Kano** – Mahalarci na daban ",
-                            "info": "Taron Wayardakai akan fasaha na jihar kano",
-                            "text": "Samun Daman Shiga Babban Taro Na Dk."
+                            "title": "Kwararren ML",
+                            "text": "Kwarewa wajen kirkirar <b>basirar na'ura</b> da hanyoyin amfani da bayanai don magance matsaloli masu wuya.",
+                            "tags": [
+                                "AI",
+                                "Machine Learning",
+                                "Data"
+                            ]
                         },
                         "fr": {
-                            "title": "**أفضل مقدم عرض** – مؤتمر كانو الرقمي",
-                            "info": "مؤتمر مطوري كانو الرقمي",
-                            "text": "فاز بجائزة أفضل مقدم عرض في مؤتمر كانو الرقمي."
+                            "title": "خبير تعلم الآلة",
+                            "text": "متخصص في تطوير <b>نماذج الذكاء الاصطناعي</b> والحلول القائمة على البيانات للمشكلات المعقدة.",
+                            "tags": [
+                                "AI",
+                                "تعلم الآلة",
+                                "بيانات"
+                            ]
                         }
                     }
                 },
                 {
-                    "dates": { "start": "06/01/2023", "end": null },
-                    "links": [
-                        { "string": "more_info", "href": "https://google.com" }
-                    ],
+                    "categoryId": "main",
+                    "icon": {
+                        "img": null,
+                        "fa": "fa-solid fa-book-quran",
+                        "faColors": {
+                            "bg": "#2E8B57",
+                            "fill": "#fff"
+                        }
+                    },
+                    "links": [],
+                    "media": {
+                        "youtubeVideo": null,
+                        "screenshots": {
+                            "aspectRatio": "16:9",
+                            "images": [
+                                "images/pictures/kuka.jpeg",
+                                "images/pictures/nwu.jpeg"
+                            ]
+                        }
+                    },
                     "locales": {
                         "en": {
-                            "title": "**Best Full Stack Developer** – Tech Innovator Awards",
-                            "info": " KANGIS BULLETIN",
-                            "text": "Recognized for designing an efficient and scalable Full Stack architecture that improved system performance and reliability."
+                            "title": "Qur'anic Memorization",
+                            "text": "Completed the memorization of the Holy Qur'an at <b>Thimarul Qur'an Fagge</b>.",
+                            "tags": [
+                                "Qur'an",
+                                "Memorization",
+                                "Education"
+                            ]
                         },
                         "es": {
-                            "title": "**Kwararren Injinya Na Full Stack** – Taron Karrama Injiniyoyi",
-                            "info": "JARIDAR KANGIS",
-                            "text": "Samun kyautar tech director nadaban a KANGIS."
+                            "title": "Haddar Al-Qur'ani",
+                            "text": "Samun nasarar haddace <b>Al-Qur'ani mai girma</b> a makarantar Thimarul Qur'an Fagge.",
+                            "tags": [
+                                "Al-Qur'ani",
+                                "Hadda",
+                                "Ilmi"
+                            ]
                         },
                         "fr": {
-                            "title": "**أفضل مطور Full Stack** – جوائز مبتكري التقنية",
-                            "info": "نشرة KANGIS",
-                            "text": "تم تكريمه لتصميمه بنية Full Stack فعالة وقابلة للتوسع مما حسّن أداء النظام وموثوقيته."
+                            "title": "تحفيظ القرآن الكريم",
+                            "text": "إتمام حفظ القرآن الكريم كاملاً في مدرسة <b>ثمار القرآن فاجي</b>.",
+                            "tags": [
+                                "القرآن",
+                                "تحفيظ",
+                                "تعليم"
+                            ]
                         }
                     }
                 }

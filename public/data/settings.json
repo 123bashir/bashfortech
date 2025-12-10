@@ -2,37 +2,43 @@
     "version": "1.0.0",
     "animatedCursorEnabled": true,
     "fullScreenButtonEnabled": true,
-
     "preloader": {
         "enabled": true,
         "title": "<b>BashFortech</b>",
         "subtitle": "By Bashir Yusuf Muhammad"
     },
-
     "profile": {
         "name": "Bashir Yusuf Muhammad",
         "stylizedName": "<strong>Bash**Fortech**</strong>",
         "logoUrl": "images/svg/logo.svg",
-        "profilePictureUrl": "images/pictures/avatar.jpg",
-
+        "profilePictureUrl": "images/pictures/bashne (1).jpg",
         "locales": {
-            "en": { "role": "Full Stack Web Developer" },
-            "es": { "role": "Ina Gina Yanar Gizo Gizo" },
-            "fr": { "role": "مطور مواقع ويب" }
+            "en": {
+                "role": "Full Stack Web Developer"
+            },
+            "es": {
+                "role": "Ina Gina Yanar Gizo Gizo"
+            },
+            "fr": {
+                "role": "مطور مواقع ويب"
+            }
         }
     },
-
     "status": {
         "visible": true,
         "available": true,
-
         "locales": {
-            "en": { "message": "Available for freelance!" },
-            "es": { "message": "Ina Yin freelancing Sosai" },
-            "fr": { "message": "متاح للعمل الحر!" }
+            "en": {
+                "message": "Available for freelance!"
+            },
+            "es": {
+                "message": "Ina Yin freelancing Sosai"
+            },
+            "fr": {
+                "message": "متاح للعمل الحر!"
+            }
         }
     },
-
     "supportedThemes": [
         {
             "id": "dark",
@@ -45,7 +51,6 @@
             "icon": "fa-solid fa-sun"
         }
     ],
-
     "supportedLanguages": [
         {
             "name": "English",
@@ -66,7 +71,6 @@
             "flagUrl": "images/flags/flag.png"
         }
     ],
-
     "emailjs": {
         "publicKey": "tzObcsmOwHvPy6Rhp",
         "serviceId": "service_4h8g7vb",

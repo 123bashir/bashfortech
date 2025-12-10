@@ -7,7 +7,6 @@
       "title_long": "I'm **Bashir Yusuf Muhammad**",
       "icon": "👋"
     },
-
     "es": {
       "title": "Barka Da Zuwa",
       "title_menu": "Bayanaina..",
@@ -15,7 +14,6 @@
       "title_long": "Nine **Bashir Yusuf Muhammad!**",
       "icon": "🌍"
     },
-
     "fr": {
       "title": "مرحبا!",
       "title_menu": "معلومات عني",
@@ -24,7 +22,6 @@
       "icon": "🤝"
     }
   },
-
   "articles": [
     {
       "id": "contact_list",
@@ -38,54 +35,81 @@
         "es": {},
         "fr": {}
       },
-
       "items": [
         {
           "value": "Northwest University Kano – NWU KANO",
-          "links": [{ "href": null }],
+          "links": [
+            {
+              "href": null
+            }
+          ],
           "icon": {
             "img": null,
             "fa": "fa-solid fa-university",
-            "faColors": { "bg": null, "fill": null }
+            "faColors": {
+              "bg": null,
+              "fill": null
+            }
           }
         },
         {
           "value": "basheeryusufagge012@gmail.com",
-          "links": [{ "href": "mailto:basheeryusufagge012@gmail.com" }],
+          "links": [
+            {
+              "href": "mailto:basheeryusufagge012@gmail.com"
+            }
+          ],
           "icon": {
             "img": null,
             "fa": "fa-solid fa-envelope",
-            "faColors": { "bg": null, "fill": null }
+            "faColors": {
+              "bg": null,
+              "fill": null
+            }
           }
         },
         {
           "value": "@123bashir",
-          "links": [{ "href": "https://github.com/bashfortech" }],
+          "links": [
+            {
+              "href": "https://github.com/bashfortech"
+            }
+          ],
           "icon": {
             "img": null,
             "fa": "fa-brands fa-github",
-            "faColors": { "bg": null, "fill": null }
+            "faColors": {
+              "bg": null,
+              "fill": null
+            }
           }
         }
       ]
     },
-
     {
       "id": "short_description",
       "component": "ArticleInfoBlock",
       "config": {},
       "locales": {
-        "en": { "title": "**A little bit** about me..." },
-        "es": { "title": "**Kadan Dagacin** Bayanaina..." },
-        "fr": { "title": "**قليل من** المعلومات عني..." }
+        "en": {
+          "title": "**A little bit** about me..."
+        },
+        "es": {
+          "title": "**Kadan Dagacin** Bayanaina..."
+        },
+        "fr": {
+          "title": "**قليل من** المعلومات عني..."
+        }
       },
-
       "items": [
         {
           "icon": {
-            "img": "images/svg/logo.svg",
+            "img": "images/pictures/bashne (1).jpg",
             "fa": null,
-            "faColors": { "bg": null, "fill": null }
+            "faColors": {
+              "bg": null,
+              "fill": null
+            }
           },
           "locales": {
             "en": {
@@ -101,21 +125,29 @@
         }
       ]
     },
-
     {
       "id": "testimonials",
       "component": "ArticleTestimonials",
       "config": {},
       "locales": {
-        "en": { "title": "Client **testimonials**" },
-        "es": { "title": "Bayanan Jama ata  **Akaina**" },
-        "fr": { "title": "آراء **العملاء**" }
+        "en": {
+          "title": "Client **testimonials**"
+        },
+        "es": {
+          "title": "Bayanan Jama ata  **Akaina**"
+        },
+        "fr": {
+          "title": "آراء **العملاء**"
+        }
       },
-
       "items": [
         {
           "value": "Abdullahi Aminu Mudi",
-          "links": [{ "href": "https://linkedin.com" }],
+          "links": [
+            {
+              "href": "https://linkedin.com"
+            }
+          ],
           "icon": {
             "img": "images/pictures/abdullahi.jpg",
             "fa": "fa-solid fa-user-tie",
@@ -136,14 +168,20 @@
             }
           }
         },
-
         {
           "value": "Sulaiman Alhaji Sani",
-          "links": [{ "href": "https://github.com" }],
+          "links": [
+            {
+              "href": "https://github.com"
+            }
+          ],
           "icon": {
             "img": "images/pictures/sas.jpg",
             "fa": "fa-solid fa-laptop-code",
-            "faColors": { "bg": null, "fill": null }
+            "faColors": {
+              "bg": null,
+              "fill": null
+            }
           },
           "locales": {
             "en": {
@@ -160,14 +198,20 @@
             }
           }
         },
-
         {
           "value": "Anwar Rufa'i Gwadabe",
-          "links": [{ "href": null }],
+          "links": [
+            {
+              "href": null
+            }
+          ],
           "icon": {
             "img": "images/pictures/anwar.jpg",
             "fa": "fa-solid fa-briefcase",
-            "faColors": { "bg": null, "fill": null }
+            "faColors": {
+              "bg": null,
+              "fill": null
+            }
           },
           "locales": {
             "en": {
@@ -184,14 +228,20 @@
             }
           }
         },
-
         {
           "value": "Mustapha Bello Ado",
-          "links": [{ "href": "https://dribbble.com" }],
+          "links": [
+            {
+              "href": "https://dribbble.com"
+            }
+          ],
           "icon": {
             "img": "images/pictures/musty.jpg",
             "fa": "fa-solid fa-lightbulb",
-            "faColors": { "bg": null, "fill": null }
+            "faColors": {
+              "bg": null,
+              "fill": null
+            }
           },
           "locales": {
             "en": {
@@ -210,7 +260,6 @@
         }
       ]
     },
-
     {
       "id": "interests",
       "component": "ArticleGrid",
@@ -218,11 +267,16 @@
         "format": "grid"
       },
       "locales": {
-        "en": { "title": "Personal **interests**" },
-        "es": { "title": "Abubuwan **Da nake So**" },
-        "fr": { "title": "**اهتماماتي** الشخصية" }
+        "en": {
+          "title": "Personal **interests**"
+        },
+        "es": {
+          "title": "Abubuwan **Da nake So**"
+        },
+        "fr": {
+          "title": "**اهتماماتي** الشخصية"
+        }
       },
-
       "items": [
         {
           "icon": {
@@ -246,7 +300,6 @@
             }
           }
         },
-
         {
           "icon": {
             "img": null,
@@ -269,7 +322,6 @@
             }
           }
         },
-
         {
           "icon": {
             "img": null,
@@ -292,7 +344,6 @@
             }
           }
         },
-
         {
           "icon": {
             "img": null,
@@ -315,7 +366,6 @@
             }
           }
         },
-
         {
           "icon": {
             "img": null,
@@ -338,7 +388,6 @@
             }
           }
         },
-
         {
           "icon": {
             "img": null,

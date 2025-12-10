@@ -5,33 +5,35 @@
       "title_long_prefix": "Don't hesitate to",
       "title_long": "**Contact** Me"
     },
-
     "es": {
       "title": "Yi Magana Dani",
       "title_long_prefix": "Tuntubeni Kai Tsaye",
       "title_long": "**Tuntubeni**ni"
     },
-
     "fr": {
       "title": "اتصال",
       "title_long_prefix": "لا تتردد في",
       "title_long": "**اتصل** بي"
     }
   },
-
   "articles": [
     {
       "id": "contact_form",
       "component": "ArticleContactForm",
       "config": {},
       "locales": {
-        "en": {"title": "Send me a **message**"},
-        "es": {"title": "Turamin **Sako**"},
-        "fr": {"title": "أرسل لي **رسالة**"}
+        "en": {
+          "title": "Send me a **message**"
+        },
+        "es": {
+          "title": "Turamin **Sako**"
+        },
+        "fr": {
+          "title": "أرسل لي **رسالة**"
+        }
       },
       "items": null
     },
-
     {
       "id": "contact_list",
       "component": "ArticleGrid",
@@ -39,111 +41,177 @@
         "format": "grid"
       },
       "locales": {
-        "en": {"title": "Or if you **prefer**..."},
-        "es": {"title": "Kokuma **Kazabi**..."},
-        "fr": {"title": "أو إذا كنت **تفضل**..."}
+        "en": {
+          "title": "Or if you **prefer**..."
+        },
+        "es": {
+          "title": "Kokuma **Kazabi**..."
+        },
+        "fr": {
+          "title": "أو إذا كنت **تفضل**..."
+        }
       },
-
       "items": [
         {
           "value": "+(234) 7060913899",
           "links": [
-            {"href": "tel:+2347060913899"}
+            {
+              "href": "tel:+2347060913899"
+            }
           ],
           "icon": {
             "img": null,
             "fa": "fa-solid fa-phone",
-            "faColors": {"bg": null, "fill": null}
+            "faColors": {
+              "bg": null,
+              "fill": null
+            }
           },
           "locales": {
-            "en": {"title": "Phone"},
-            "es": {"title": "Waya"},
-            "fr": {"title": "هاتف"}
+            "en": {
+              "title": "Phone"
+            },
+            "es": {
+              "title": "Waya"
+            },
+            "fr": {
+              "title": "هاتف"
+            }
           }
         },
-
         {
           "value": "basheeryusufagge012@gmail.com",
           "links": [
-            {"href": "basheeryusufagge012@gmail.com"}
+            {
+              "href": "mailto:basheeryusufagge012@gmail.com"
+            }
           ],
           "icon": {
             "img": null,
             "fa": "fa-solid fa-envelope",
-            "faColors": {"bg": null, "fill": null}
+            "faColors": {
+              "bg": null,
+              "fill": null
+            }
           },
           "locales": {
-            "en": {"title": "E-mail"},
-            "es": {"title": "Imel"},
-            "fr": {"title": "البريد الإلكتروني"}
+            "en": {
+              "title": "E-mail"
+            },
+            "es": {
+              "title": "Imel"
+            },
+            "fr": {
+              "title": "البريد الإلكتروني"
+            }
           }
         },
-
         {
-          "value": "@bashir",
+          "value": "Bashir Yusuf Muhammad",
           "links": [
-            {"href": "https://linkedin.com"}
+            {
+              "href": "https://www.linkedin.com/in/bashir-yusuf-muhammad-148487352/"
+            }
           ],
           "icon": {
             "img": null,
             "fa": "fa-brands fa-linkedin",
-            "faColors": {"bg": null, "fill": null}
+            "faColors": {
+              "bg": null,
+              "fill": null
+            }
           },
           "locales": {
-            "en": {"title": "Linkedin"},
-            "es": {"title": "Linkedin"},
-            "fr": {"title": "لينكدإن"}
+            "en": {
+              "title": "Linkedin"
+            },
+            "es": {
+              "title": "Linkedin"
+            },
+            "fr": {
+              "title": "لينكدإن"
+            }
           }
         },
-
         {
-          "value": "Bashir Yusuf",
+          "value": "Basheer Yusuf Muhammad",
           "links": [
-            {"href": "https://facebook.com"}
+            {
+              "href": "https://www.facebook.com/basheeryusuf.muhammad.7"
+            }
           ],
           "icon": {
             "img": null,
             "fa": "fa-brands fa-facebook",
-            "faColors": {"bg": null, "fill": null}
+            "faColors": {
+              "bg": null,
+              "fill": null
+            }
           },
           "locales": {
-            "en": {"title": "Facebook"},
-            "es": {"title": "Facebook"},
-            "fr": {"title": "فيسبوك"}
+            "en": {
+              "title": "Facebook"
+            },
+            "es": {
+              "title": "Facebook"
+            },
+            "fr": {
+              "title": "فيسبوك"
+            }
           }
         },
-
         {
-          "value": "@maryam@Bash",
+          "value": "@bashir_khaleepha12",
           "links": [
-            {"href": "https://instagram.com"}
+            {
+              "href": "https://www.instagram.com/bashir_khaleepha12/"
+            }
           ],
           "icon": {
             "img": null,
             "fa": "fa-brands fa-instagram",
-            "faColors": {"bg": null, "fill": null}
+            "faColors": {
+              "bg": null,
+              "fill": null
+            }
           },
           "locales": {
-            "en": {"title": "Instagram"},
-            "es": {"title": "Instagram"},
-            "fr": {"title": "إنستغرام"}
+            "en": {
+              "title": "Instagram"
+            },
+            "es": {
+              "title": "Instagram"
+            },
+            "fr": {
+              "title": "إنستغرام"
+            }
           }
         },
-
         {
-          "value": "@markchoi",
+          "value": "@bashir_khaleepha12",
           "links": [
-            {"href": "https://tiktok.com"}
+            {
+              "href": "https://www.tiktok.com/@bashir_khaleepha12"
+            }
           ],
           "icon": {
             "img": null,
             "fa": "fa-brands fa-tiktok",
-            "faColors": {"bg": null, "fill": null}
+            "faColors": {
+              "bg": null,
+              "fill": null
+            }
           },
           "locales": {
-            "en": {"title": "TikTok"},
-            "es": {"title": "TikTok"},
-            "fr": {"title": "تيك توك"}
+            "en": {
+              "title": "TikTok"
+            },
+            "es": {
+              "title": "TikTok"
+            },
+            "fr": {
+              "title": "تيك توك"
+            }
           }
         }
       ]

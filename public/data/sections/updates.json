@@ -6,14 +6,12 @@
             "title_long_prefix": "Take a look at my",
             "title_long": "Recent **Updates**"
         },
-
         "es": {
             "title": "Rayuwar Yanzu..",
             "title_menu": "Bayanai",
             "title_long_prefix": "Kalli",
             "title_long": "Bayanai **NaYanzu**"
         },
-
         "fr": {
             "title": "الحياة مؤخراً",
             "title_menu": "التحديثات",
@@ -21,14 +19,12 @@
             "title_long": "**آخر التحديثات**"
         }
     },
-
     "articles": [
         {
             "id": "fun_facts",
             "component": "ArticleServices",
             "config": {},
             "locales": {},
-
             "items": [
                 {
                     "icon": {
@@ -135,20 +131,23 @@
                         }
                     }
                 }
-
             ]
         },
-
         {
             "id": "updates",
             "component": "ArticleThread",
             "config": {},
             "locales": {
-                "en": { "title": "Quick **Facts**" },
-                "es": { "title": "Bayanai dake **Nakusa**" },
-                "fr": { "title": "**حقائق** سريعة" }
+                "en": {
+                    "title": "Quick **Facts**"
+                },
+                "es": {
+                    "title": "Bayanai dake **Nakusa**"
+                },
+                "fr": {
+                    "title": "**حقائق** سريعة"
+                }
             },
-
             "items": [
                 {
                     "dates": {
@@ -159,7 +158,7 @@
                     "locales": {
                         "en": {
                             "title": "Relocated to **Qatar!**",
-                            "text": "Successfully transitioned to California to explore new career opportunities in the tech industry, leveraging the vibrant local ecosystem to enhance my professional growth."
+                            "text": "Successfully transitioned to Qatar to explore new career opportunities in the tech industry, leveraging the vibrant local ecosystem to enhance my professional growth."
                         },
                         "es": {
                             "title": "Shirye Shiryen Tafiya**Qatar!**",
@@ -171,14 +170,16 @@
                         }
                     }
                 },
-
                 {
                     "dates": {
                         "start": "05/12/2023",
                         "end": null
                     },
                     "links": [
-                        {"string": "see_more", "href": "https://youtube.com"}
+                        {
+                            "string": "see_more",
+                            "href": "https://www.youtube.com/@bashfortech"
+                        }
                     ],
                     "locales": {
                         "en": {
@@ -195,7 +196,6 @@
                         }
                     }
                 },
-
                 {
                     "dates": {
                         "start": "11/05/2024",
@@ -217,14 +217,16 @@
                         }
                     }
                 },
-
                 {
                     "dates": {
                         "start": "12/12/2024",
                         "end": null
                     },
                     "links": [
-                        { "string": "see_more", "href": "https://ryanbalieiro.github.io/react-portfolio-template/" }
+                        {
+                            "string": "see_more",
+                            "href": "https://bashfortech.onrender.com/"
+                        }
                     ],
                     "locales": {
                         "en": {

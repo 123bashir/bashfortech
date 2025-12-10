@@ -5,111 +5,148 @@
             "title_long_prefix": "Take a look at",
             "title_long": "My **Portfolio**"
         },
-
         "es": {
             "title": "Portafolio",
             "title_long_prefix": "Kalli",
             "title_long": "Dukkan **Portafolio Dina**"
         },
-
         "fr": {
             "title": "المعرض",
             "title_long_prefix": "ألقِ نظرة على",
             "title_long": "**معرضي**"
         }
     },
-
     "articles": [
         {
             "id": "portfolio",
             "component": "ArticlePortfolio",
             "config": {},
             "locales": {},
-
             "categories": [
                 {
                     "id": "apps",
                     "locales": {
-                        "en": {"singular": "App", "plural": "Apps"},
-                        "es": {"singular": "Manhaja", "plural": "Manhajoji"},
-                        "fr": {"singular": "تطبيق", "plural": "تطبيقات"}
+                        "en": {
+                            "singular": "App",
+                            "plural": "Apps"
+                        },
+                        "es": {
+                            "singular": "Manhaja",
+                            "plural": "Manhajoji"
+                        },
+                        "fr": {
+                            "singular": "تطبيق",
+                            "plural": "تطبيقات"
+                        }
                     }
                 },
                 {
                     "id": "websites",
                     "locales": {
-                        "en": {"singular": "Website", "plural": "Web"},
-                        "es": {"singular": "Yanar Gizo Gizo", "plural": "Yanar Gizo"},
-                        "fr": {"singular": "موقع ويب", "plural": "مواقع"}
+                        "en": {
+                            "singular": "Website",
+                            "plural": "Web"
+                        },
+                        "es": {
+                            "singular": "Yanar Gizo Gizo",
+                            "plural": "Yanar Gizo"
+                        },
+                        "fr": {
+                            "singular": "موقع ويب",
+                            "plural": "مواقع"
+                        }
                     }
                 },
                 {
                     "id": "utilities",
                     "locales": {
-                        "en": {"singular": "Utility", "plural": "Utilities"},
-                        "es": {"singular": "Aiki", "plural": "Aiyuka"},
-                        "fr": {"singular": "أداة", "plural": "أدوات"}
+                        "en": {
+                            "singular": "Utility",
+                            "plural": "Utilities"
+                        },
+                        "es": {
+                            "singular": "Aiki",
+                            "plural": "Aiyuka"
+                        },
+                        "fr": {
+                            "singular": "أداة",
+                            "plural": "أدوات"
+                        }
                     }
                 }
             ],
-
             "items": [
                 {
                     "categoryId": "utilities",
                     "icon": {
-                        "img": "images/pictures/project-logo-3.png",
+                        "img": "images/pictures/youtube.jpeg",
                         "fa": "",
-                        "faColors": {"bg": null, "fill": null}
+                        "faColors": {
+                            "bg": null,
+                            "fill": null
+                        }
                     },
-
                     "links": [
-                        {"faIcon": "fa-brands fa-github", "href": "https://github.com"},
-                        {"faIcon": "fa-brands fa-npm", "href": "https://npm.com"}
+                        {
+                            "faIcon": "fa-solid fa-link",
+                            "href": "https://bashfortechvideoplayer.onrender.com/"
+                        }
                     ],
-
                     "media": {
-                        "youtubeVideo": "https://www.youtube.com/watch?v=32XsfeIX_rM",
+                        "youtubeVideo": "https://www.youtube.com/watch?v=stwTyIy6Ae4",
                         "screenshots": {
                             "aspectRatio": null,
                             "images": []
                         }
                     },
-
                     "locales": {
                         "en": {
-                            "title": "BashCorona",
-                            "text": "A <b>RESTful API</b> backend built with <b>Node.js</b>, designed for high-performance data processing and real-time event handling.",
-                            "tags": ["API", "REST", "Backend"]
+                            "title": "Youtube Video Player",
+                            "text": "A custom <b>Video Player</b> built with <b>React</b>, featuring advanced controls, obfuscation, and a seamless viewing experience.",
+                            "tags": [
+                                "Video Player",
+                                "React",
+                                "Frontend"
+                            ]
                         },
                         "es": {
-                            "title": "KayanAikinBash",
-                            "text": "Fasahar <b>API RESTful</b> Wacca Nayita da <b>Node.js</b>, Domin Ansar Bayanai Da Aiki Ba Kakkautawa.",
-                            "tags": ["API", "REST", "Backend"]
+                            "title": "Manhajar Kallon Video",
+                            "text": "Manhajar <b>Kallon Video</b> wanda aka gina da <b>React</b>, yana dauke da abubuwan more rayuwa da tsaro.",
+                            "tags": [
+                                "Video Player",
+                                "React",
+                                "Frontend"
+                            ]
                         },
                         "fr": {
-                            "title": "BashCorona",
-                            "text": "واجهة خلفية لواجهة برمجة تطبيقات <b>RESTful</b> مبنية باستخدام <b>Node.js</b>، مصممة لمعالجة البيانات عالية الأداء والتعامل مع الأحداث في الوقت الفعلي.",
-                            "tags": ["واجهة برمجة تطبيقات", "REST", "واجهة خلفية"]
+                            "title": "مشغل الفيديو",
+                            "text": "مشغل <b>فيديو</b> مخصص مبني باستخدام <b>React</b>، يتميز بتحكم متقدم وتجربة مشاهدة سلسة.",
+                            "tags": [
+                                "مشغل فيديو",
+                                "React",
+                                "واجهة أمامية"
+                            ]
                         }
-                        
                     }
                 },
-
                 {
                     "categoryId": "apps",
                     "icon": {
                         "img": "images/pictures/mufallogo.png",
                         "fa": "",
-                        "faColors": {"bg": null, "fill": null}
+                        "faColors": {
+                            "bg": null,
+                            "fill": null
+                        }
                     },
-
                     "links": [
-                        {"faIcon": "fa-brands fa-apple", "href": "https://apple.com"},
-                        {"faIcon": "fa-brands fa-google-play", "href": "https://play.google.com/store/apps/details?id=com.smartshot.MufalDataSub"}
+                        {
+                            "faIcon": "fa-brands fa-google-play",
+                            "href": "https://play.google.com/store/apps/details?id=com.smartshot.MufalDataSub"
+                        }
                     ],
-
                     "media": {
-                        "youtubeVideo": "https://www.youtube.com/watch?v=TfgBHC5gvTI",
+                        "youtubeVideo": null,
                         "screenshots": {
                             "aspectRatio": "9:16",
                             "images": [
@@ -121,40 +158,56 @@
                             ]
                         }
                     },
-
                     "locales": {
                         "en": {
                             "title": "Mufaldatasub App",
                             "text": "A Virtual Top UP Using <b>React-Native</b>, Used To Top Up Airtime And Data From Your Home <b>Efficiently</b>.",
-                            "tags": ["React-Native", "Airtime And Data", "Payment-Gateway"]
+                            "tags": [
+                                "React-Native",
+                                "Airtime And Data",
+                                "Payment-Gateway"
+                            ]
                         },
                         "es": {
                             "title": "Manhajar Mufaldatasub",
                             "text": "Manhajar saida kati da data nayitane da <b>React-Native</b>, Ta Saukakewa Mutane Siyan Data Me Araha  <b>batareda sunsha wahalaba</b>.",
-                             "tags": ["React-Native", "Airtime And Data", "Payment-Gateway"]
-
+                            "tags": [
+                                "React-Native",
+                                "Airtime And Data",
+                                "Payment-Gateway"
+                            ]
                         },
                         "fr": {
                             "title": "Mufaldatasub App",
                             "text": "تعبئة افتراضية باستخدام <b>React-Native</b>، تُستخدم لشحن الرصيد وحزم البيانات من منزلك <b>بكفاءة</b>.",
-                            "tags": ["React-Native", "الرصيد والبيانات", "بوابة الدفع"]
+                            "tags": [
+                                "React-Native",
+                                "الرصيد والبيانات",
+                                "بوابة الدفع"
+                            ]
                         }
                     }
                 },
-
                 {
                     "categoryId": "apps",
                     "icon": {
                         "img": "images/pictures/nacoslogo.png",
                         "fa": "",
-                        "faColors": {"bg": null, "fill": null}
+                        "faColors": {
+                            "bg": null,
+                            "fill": null
+                        }
                     },
-
                     "links": [
-                        {"faIcon": "fa-brands fa-apple", "href": "https://play.google.com/store/apps/details?id=com.smartshot.nacos"},
-                        {"faIcon": "fa-brands fa-google-play", "href": "https://google.com"}
+                        {
+                            "faIcon": "fa-brands fa-apple",
+                            "href": ""
+                        },
+                        {
+                            "faIcon": "fa-brands fa-google-play",
+                            "href": "https://play.google.com/store/apps/details?id=com.smartshot.nacos"
+                        }
                     ],
-
                     "media": {
                         "youtubeVideo": null,
                         "screenshots": {
@@ -162,161 +215,58 @@
                             "images": [
                                 "images/pictures/n1.jpg",
                                 "images/pictures/n2.jpg",
-                                "images/pictures/n3.jpg"
-                                
+                                "images/pictures/n3.jpg",
+                                "images/pictures/n4.jpg",
+                                "images/pictures/n5.jpg"
                             ]
                         }
                     },
-
                     "locales": {
                         "en": {
                             "title": "Nacos App",
                             "text": "An Elearning Platform Using <b>Flutter</b>, enabling Student In And Outside to Have Learning Materials,  and Also Upload From Their <b>Side</b> So That We Can Create Online Student Enviroment.",
-                            "tags": ["Flutter", "Node js", "MySql"]
+                            "tags": [
+                                "Flutter",
+                                "Node js",
+                                "MySql"
+                            ]
                         },
                         "es": {
                             "title": "Manhajar Nacos",
                             "text": "Manhajar Nacos Tana Taimakawa Dalibai Na Ciki Da Wajen Kano Domin Samun Kayan Karatu Nayi Amfani Da <b>Flutter</b>,  Tayadda Dalibai Zasu Samu Wata Sabuwar Duniya Ta Samun Kayan Karatu Da kuma Bayada Damar Daurawa.",
-                            "tags": ["Flutter", "Node js", "My Sql"]
+                            "tags": [
+                                "Flutter",
+                                "Node js",
+                                "My Sql"
+                            ]
                         },
                         "fr": {
                             "title": "Nacos App",
                             "text": "منصة تعليم إلكتروني باستخدام <b>Flutter</b>، تُمكّن الطلاب داخل وخارج المؤسسة من الحصول على مواد تعليمية وكذلك رفع موادهم من طرفهم لإنشاء <b>بيئة طلابية عبر الإنترنت</b>.",
-                            "tags": ["Flutter", "Node.js", "MySQL"]
+                            "tags": [
+                                "Flutter",
+                                "Node.js",
+                                "MySQL"
+                            ]
                         }
                     }
                 },
-
                 {
                     "categoryId": "websites",
                     "icon": {
-                        "img": "images/pictures/project-logo-1.png",
+                        "img": "images/pictures/mmhs.webp",
                         "fa": "",
-                        "faColors": {"bg": null, "fill": null}
+                        "faColors": {
+                            "bg": null,
+                            "fill": null
+                        }
                     },
-
                     "links": [
-                        {"faIcon": "fa-solid fa-link", "href": "https://cash.com"}
+                        {
+                            "faIcon": "fa-solid fa-link",
+                            "href": "https://sgr.agency/solutions#"
+                        }
                     ],
-
-                    "media": {
-                        "youtubeVideo": "https://www.youtube.com/watch?v=MQe_MoJ7Iww",
-                        "screenshots": {
-                            "aspectRatio": null,
-                            "images": []
-                        }
-                    },
-
-                    "locales": {
-                        "en": {
-                            "title": "Murtala Muhammed Hospital Kano",
-                            "text": "A E-Health website built using <b>Vite+ React.js</b>, allowing Doctors and hospital Officials to <b>track </b> and manage their Patient with interactive charts and insights.",
-                            "tags": ["Vite + React.js", "Health", "Money"]
-                        },
-                        "es": {
-                            "title": "Asibitin Murtala Dake Kano",
-                            "text": "Tsarin Lafiya Na Asinitin Murtala danayi da <b>React.js</b>, Domin Saukakawa Likitoci Yin Aikin Su Ta <b>Na uara Me Kwakwalwa</b>  Batareda Shan Wata Wahalaba.",
-                            "tags": ["Next.js", "Finanzas", "Dinero"]
-                        },
-                        "fr": {
-                            "title": "Murtala Muhammed Hospital Kano",
-                            "text": "موقع صحي إلكتروني مبني باستخدام <b>Vite + React.js</b>، يتيح للأطباء ومسؤولي المستشفى <b>تتبّع</b> مرضاهم وإدارتهم عبر مخططات تفاعلية ورؤى تحليلية.",
-                            "tags": ["Vite + React.js", "الصحة", "المال"]
-                        }
-                    }
-                },
-
-                {
-                    "categoryId": "apps",
-                    "icon": {
-                        "img": "images/pictures/project-logo-2.png",
-                        "fa": "",
-                        "faColors": {"bg": null, "fill": null}
-                    },
-
-                    "links": [
-                        {"faIcon": "fa-brands fa-apple", "href": "https://apple.com"},
-                        {"faIcon": "fa-brands fa-google-play", "href": "https://google.com"}
-                    ],
-
-                    "media": {
-                        "youtubeVideo": null,
-                        "screenshots": {
-                            "aspectRatio": null,
-                            "images": []
-                        }
-                    },
-
-                    "locales": {
-                        "en": {
-                            "title": "Murtala Muhammed Hospital Kano",
-                            "text": "A powerful Desktop app designed with <b>Electron jS</b> To Help Hospital Official To Manage Their Services Using Their Personal PCs .",
-                            "tags": ["Electron", "Vite", "Desktop"]
-                        },
-                        "es": {
-                            "title": "Manhajar Kan Komfuta Ta Asibitin Murtala Kano",
-                            "text": "Nayishine Da <b>Electron</b> Domin Bawa Likitocin Asibitin yin amfani da komai ta hanyar Komfutarsu acikin <b>Ofishinsu</b>.",
-                            "tags": ["Electron", "Vite + React.js", "Desktop"]
-                        },
-                        "fr": {
-                            "title": "Murtala Muhammed Hospital Kano",
-                            "text": "تطبيق سطح مكتب قوي مُصمم باستخدام <b>Electron JS</b> لمساعدة موظفي المستشفى على إدارة خدماتهم باستخدام حواسيبهم الشخصية.",
-                            "tags": ["Electron", "Vite", "سطح المكتب"]
-                        }
-                    }
-                },
-
-                {
-                    "categoryId": "websites",
-                    "icon": {
-                        "img": "images/pictures/project-logo-5.png",
-                        "fa": "",
-                        "faColors": {"bg": null, "fill": null}
-                    },
-
-                    "links": [
-                        {"faIcon": "fa-solid fa-link", "href": "https://sweetscoops.com"}
-                    ],
-
-                    "media": {
-                        "youtubeVideo": null,
-                        "screenshots": {
-                            "aspectRatio": null,
-                            "images": []
-                        }
-                    },
-
-                    "locales": {
-                        "en": {
-                            "title": "Alaro Website",
-                            "text": "A Shipping and Transport website built with <b>React And Node </b>  featuring a Real Time  Track of <b>Lorries</b> Between Kano To Lagos   And Vice Versa.",
-                            "tags": ["WooCommerce", "Food", "Desserts"]
-                        },
-                        "es": {
-                            "title": "Shafin Alaro na web",
-                            "text": "shafin zirga zirga wanda nayishi da <b>React And Node </b> Domin Saukakawa yan kasuwa ganin kaaynsu nantake <b>da motocinsu</b> tsakanin lagos zuwa kano.",
-                            "tags": ["WooCommerce", "Comida", "Postres"]
-                        },
-                        "fr": {
-                            "title": "Alaro Website",
-                            "text": "موقع للشحن والنقل مبني باستخدام <b>React وNode</b>، يوفّر تتبّعاً آنياً <b>للشاحنات</b> بين كانو ولاغوس والعكس.",
-                            "tags": ["WooCommerce", "طعام", "حلويات"]
-                        }
-                    }
-                },
-
-                {
-                    "categoryId": "websites",
-                    "icon": {
-                        "img": null,
-                        "fa": "fa-solid fa-guitar",
-                        "faColors": {"bg": "#111", "fill": "#EEE"}
-                    },
-
-                    "links": [
-                        {"faIcon": "fa-solid fa-link", "href": "https://rockverse.com"}
-                    ],
-
                     "media": {
                         "youtubeVideo": "",
                         "screenshots": {
@@ -324,88 +274,56 @@
                             "images": []
                         }
                     },
-
                     "locales": {
                         "en": {
-                            "title": "KANGIS Accounting Department",
-                            "text": "A dynamic Accounting  website developed with <b>React + Vite</b>, showcasing Transaction, Orders, and <b>Information of KANGIS</b>.",
-                            "tags": ["Vite + React.js", "GIS", "Node js"]
+                            "title": "Murtala Muhammed Hospital Kano",
+                            "text": "A E-Health website built using <b>Vite+ React.js</b>, allowing Doctors and hospital Officials to <b>track </b> and manage their Patient with interactive charts and insights.",
+                            "tags": [
+                                "Vite + React.js",
+                                "Health",
+                                "Money"
+                            ]
                         },
                         "es": {
-                            "title": "MANHAJAR ACCOUNTING KANGIS",
-                            "text": "Cikakken website na hukumar kangis dake kano bangaren accounting",
-                            "tags": ["Vite + React.js", "GIS", "Node js"]
+                            "title": "Asibitin Murtala Dake Kano",
+                            "text": "Tsarin Lafiya Na Asinitin Murtala danayi da <b>React.js</b>, Domin Saukakawa Likitoci Yin Aikin Su Ta <b>Na uara Me Kwakwalwa</b>  Batareda Shan Wata Wahalaba.",
+                            "tags": [
+                                "Next.js",
+                                "Finanzas",
+                                "Dinero"
+                            ]
                         },
                         "fr": {
-                            "title": "قسم المحاسبة في KANGIS",
-                            "text": "موقع محاسبي ديناميكي مطوّر باستخدام <b>React + Vite</b>، يستعرض المعاملات والطلبات و<b>معلومات KANGIS</b>.",
-                            "tags": ["Vite + React.js", "GIS", "Node.js"]
-                        },
-                        "ko": {
-                            "title": "RockVerse",
-                            "text": "<b>Django</b>로 개발된 동적인 음악 및 엔터테인먼트 웹사이트로, 록 음악 뉴스, 이벤트 및 <b>스트리밍 콘텐츠</b>를 제공합니다.",
-                            "tags": ["Django", "음악", "록"]
+                            "title": "Murtala Muhammed Hospital Kano",
+                            "text": "موقع صحي إلكتروني مبني باستخدام <b>Vite + React.js</b>، يتيح للأطباء ومسؤولي المستشفى <b>تتبّع</b> مرضاهم وإدارتهم عبر مخططات تفاعلية ورؤى تحليلية.",
+                            "tags": [
+                                "Vite + React.js",
+                                "الصحة",
+                                "المال"
+                            ]
                         }
                     }
                 },
-
-                {
-                    "categoryId": "utilities",
-                    "icon": {
-                        "img": "images/pictures/project-logo-4.png",
-                        "fa": "",
-                        "faColors": {"bg": null, "fill": null}
-                    },
-
-                    "links": [
-                    ],
-
-                    "media": {
-                        "youtubeVideo": "https://www.youtube.com/watch?v=bf3Lz33nHy0",
-                        "screenshots": {
-                            "aspectRatio": null,
-                            "images": []
-                        }
-                    },
-
-                    "locales": {
-                        "en": {
-                            "title": "E-Kasuwa Platform",
-                            "text": "An Efficient E-COMMERCE platform built with <b>Vite +React </b> and <b>Node.js </b>, in order to solve  <b>BUSINESS PROBLEM</b> in and outside kano.",
-                            "tags": ["AI", "Prediction", "Soccer"]
-                        },
-                        "es": {
-                            "title": "Tsarin E-KASUWA",
-                            "text": "Cikakkiyar fasahar e-kasuwa domin magance matsalar  <b>YAN KASUWA</b> A garin Kano.",
-                            "tags": ["IA", "Predicción", "Fútbol"]
-                        },
-                        "fr": {
-                            "title": "منصة إي-كاسوا",
-                            "text": "منصة تجارة إلكترونية فعّالة مبنية باستخدام <b>Vite + React</b> و<b>Node.js</b>، لحل <b>مشكلات الأعمال</b> داخل كانو وخارجها.",
-                            "tags": ["ذكاء اصطناعي", "تنبؤ", "كرة القدم"]
-                        },
-                        "ko": {
-                            "title": "Soccer Analytics",
-                            "text": "<b>Python</b> 및 <b>TensorFlow</b>로 구축된 AI 기반 스포츠 분석 플랫폼으로, 축구에 대한 <b>예측</b> 및 팀 관리 도구를 제공합니다.",
-                            "tags": ["AI", "예측", "축구"]
-                        }
-                    }
-                },
-
                 {
                     "categoryId": "apps",
                     "icon": {
-                        "img": "",
-                        "fa": "fa-solid fa-truck-fast",
-                        "faColors": {"bg": "#007396", "fill": "#EEE"}
+                        "img": "images/pictures/amcLogo.png",
+                        "fa": "",
+                        "faColors": {
+                            "bg": null,
+                            "fill": null
+                        }
                     },
-
                     "links": [
-                        {"faIcon": "fa-brands fa-apple", "href": "https://apple.com"},
-                        {"faIcon": "fa-brands fa-google-play", "href": "https://google.com"},
-                        {"faIcon": "fa-brands fa-windows", "href": "https://windows.com"}
+                        {
+                            "faIcon": "fa-brands fa-link",
+                            "href": "https://almubarakcosmetics.com.ng"
+                        },
+                        {
+                            "faIcon": "fa-brands fa-link",
+                            "href": "https://admin.almubarakcosmetics.com.ng"
+                        }
                     ],
-
                     "media": {
                         "youtubeVideo": null,
                         "screenshots": {
@@ -413,22 +331,257 @@
                             "images": []
                         }
                     },
-
                     "locales": {
                         "en": {
-                            "title": "KANGIS APP",
-                            "text": "A cross-platform GIS app built with <b>React Native</b> and a <b>Node.js backend</b>, featuring <b>real-time GEOGRAPHIC INFORMATION</b> Of Kano State.",
-                            "tags": ["React Native", "Delivery", "Real-Time Tracking"]
+                            "title": "Almubarak Cosmetics",
+                            "text": "A powerful Desktop app designed with <b>Electron jS</b> To Help Customers To Place And Track Their Orders.",
+                            "tags": [
+                                "Electron",
+                                "Vite",
+                                "Desktop"
+                            ]
                         },
                         "es": {
-                            "title": "Manhajar KANGIS",
-                            "text": "Manhajra hukumar KANGIS wanda akayi da <b>React Native</b>amma  backend da <b>Node.js</b>, domin samun <b>BAYANAI DA TASWIRA </b> Ta jahar kano.",
-                            "tags": ["React Native", "GIS", "INFORMATION"]
+                            "title": "Almubarak Cosmetics",
+                            "text": "Nayishine Da <b>Electron</b> Domin Bawa Likitocin Asibitin yin amfani da komai ta hanyar Komfutarsu acikin <b>Ofishinsu</b>.",
+                            "tags": [
+                                "Electron",
+                                "Vite + React.js",
+                                "Desktop"
+                            ]
                         },
                         "fr": {
-                            "title": "KANGIS APP",
-                            "text": "تطبيق نظم معلومات جغرافية متعدد المنصات مبني باستخدام <b>React Native</b> وواجهة خلفية <b>Node.js</b>، يتميز ب<b>معلومات جغرافية آنية</b> لولاية كانو.",
-                            "tags": ["React Native", "توصيل", "تتبّع آني"]
+                            "title": "Murtala Muhammed Hospital Kano",
+                            "text": "تطبيق سطح مكتب قوي مُصمم باستخدام <b>Electron JS</b> لمساعدة موظفي المستشفى على إدارة خدماتهم باستخدام حواسيبهم الشخصية.",
+                            "tags": [
+                                "Electron",
+                                "Vite",
+                                "سطح المكتب"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "categoryId": "websites",
+                    "icon": {
+                        "img": null,
+                        "fa": "fa-solid fa-truck-moving",
+                        "faColors": {
+                            "bg": "#B22222",
+                            "fill": "#FFF"
+                        }
+                    },
+                    "links": [],
+                    "media": {
+                        "youtubeVideo": null,
+                        "screenshots": {
+                            "aspectRatio": null,
+                            "images": []
+                        }
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Alaro Website",
+                            "text": "A Shipping and Transport website built with <b>React And Node </b>  featuring a Real Time  Track of <b>Lorries</b> Between Kano To Lagos   And Vice Versa.",
+                            "tags": [
+                                "Logistics",
+                                "Transportation",
+                                "React"
+                            ]
+                        },
+                        "es": {
+                            "title": "Shafin Alaro na web",
+                            "text": "shafin zirga zirga wanda nayishi da <b>React And Node </b> Domin Saukakawa yan kasuwa ganin kaaynsu nantake <b>da motocinsu</b> tsakanin lagos zuwa kano.",
+                            "tags": [
+                                "Logistics",
+                                "Transportation",
+                                "React"
+                            ]
+                        },
+                        "fr": {
+                            "title": "Alaro Website",
+                            "text": "موقع للشحن والنقل مبني باستخدام <b>React وNode</b>، يوفّر تتبّعاً آنياً <b>للشاحنات</b> بين كانو ولاغوس والعكس.",
+                            "tags": [
+                                "لوجستيات",
+                                "نقل",
+                                "React"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "categoryId": "websites",
+                    "icon": {
+                        "img": "images/pictures/kangis.jpeg",
+                        "fa": null,
+                        "faColors": {
+                            "bg": "#111",
+                            "fill": "#EEE"
+                        }
+                    },
+                    "links": [
+                        {
+                            "faIcon": "fa-solid fa-link",
+                            "href": null
+                        }
+                    ],
+                    "media": {
+                        "youtubeVideo": "",
+                        "screenshots": {
+                            "aspectRatio": null,
+                            "images": []
+                        }
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "KANGIS Accounting Department",
+                            "text": "A dynamic Accounting  website developed with <b>React + Vite</b>, showcasing Transaction, Orders, and <b>Information of KANGIS</b>.",
+                            "tags": [
+                                "Vite + React.js",
+                                "GIS",
+                                "Node js"
+                            ]
+                        },
+                        "es": {
+                            "title": "MANHAJAR ACCOUNTING KANGIS",
+                            "text": "Cikakken website na hukumar kangis dake kano bangaren accounting",
+                            "tags": [
+                                "Vite + React.js",
+                                "GIS",
+                                "Node js"
+                            ]
+                        },
+                        "fr": {
+                            "title": "قسم المحاسبة في KANGIS",
+                            "text": "موقع محاسبي ديناميكي مطوّر باستخدام <b>React + Vite</b>، يستعرض المعاملات والطلبات و<b>معلومات KANGIS</b>.",
+                            "tags": [
+                                "Vite + React.js",
+                                "GIS",
+                                "Node.js"
+                            ]
+                        },
+                        "ko": {
+                            "title": "KANGIS",
+                            "text": "",
+                            "tags": [
+                                "Vite + React.js",
+                                "GIS",
+                                "Node.js"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "categoryId": "utilities",
+                    "icon": {
+                        "img": null,
+                        "fa": "fa-solid fa-helmet-safety",
+                        "faColors": {
+                            "bg": "#333",
+                            "fill": "#FFA500"
+                        }
+                    },
+                    "links": [
+                        {
+                            "faIcon": "fa-solid fa-globe",
+                            "href": "https://greyinsaat.com"
+                        },
+                        {
+                            "faIcon": "fa-solid fa-lock",
+                            "href": "https://admin.greyinsaat.com"
+                        }
+                    ],
+                    "media": {
+                        "youtubeVideo": null,
+                        "screenshots": {
+                            "aspectRatio": null,
+                            "images": []
+                        }
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Greyinsaat",
+                            "text": "A comprehensive <b>Civil Engineering</b> platform facilitating construction management and project tracking.",
+                            "tags": [
+                                "Civil Engineering",
+                                "Construction",
+                                "Management"
+                            ]
+                        },
+                        "es": {
+                            "title": "Greyinsaat",
+                            "text": "Manhajar <b>Civil Engineering</b> domin kula da ayyukan gine-gine da tsare-tsare.",
+                            "tags": [
+                                "Civil Engineering",
+                                "Construction",
+                                "Management"
+                            ]
+                        },
+                        "fr": {
+                            "title": "Greyinsaat",
+                            "text": "منصة <b>هندسة مدنية</b> شاملة لتسهيل إدارة البناء وتتبع المشاريع.",
+                            "tags": [
+                                "هندسة مدنية",
+                                "إنشاءات",
+                                "إدارة"
+                            ]
+                        },
+                        "ko": {
+                            "title": "Greyinsaat",
+                            "text": "건설 관리 및 프로젝트 추적을 위한 포괄적인 <b>토목 공학</b> 플랫폼입니다.",
+                            "tags": [
+                                "토목 공학",
+                                "건설",
+                                "관리"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "categoryId": "apps",
+                    "icon": {
+                        "img": null,
+                        "fa": "fa-solid fa-futbol",
+                        "faColors": {
+                            "bg": "#2E7D32",
+                            "fill": "#FFF"
+                        }
+                    },
+                    "links": [],
+                    "media": {
+                        "youtubeVideo": null,
+                        "screenshots": {
+                            "aspectRatio": null,
+                            "images": []
+                        }
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "eFootball Scores",
+                            "text": "An app to view <b>Live Scores</b> and watch <b>Video Highlights</b> of eFootball matches, keeping you updated with the latest action.",
+                            "tags": [
+                                "Soccer",
+                                "Scores",
+                                "Highlights"
+                            ]
+                        },
+                        "es": {
+                            "title": "eFootball Sakamako",
+                            "text": "Manhajar duba <b>Sakamakon Wasa</b> da kuma kallon <b>Bidiyon Highlights</b> na eFootball, domin kasancewa da labarin abinda ke faruwa.",
+                            "tags": [
+                                "Kwallo",
+                                "Sakamako",
+                                "Highlights"
+                            ]
+                        },
+                        "fr": {
+                            "title": "نتائج eFootball",
+                            "text": "تطبيق لعرض <b>النتائج المباشرة</b> ومشاهدة <b>ملخصات الفيديو</b> لمباريات eFootball، لتبقيك على اطلاع بآخر الأحداث.",
+                            "tags": [
+                                "كرة القدم",
+                                "نتائج",
+                                "لقطات"
+                            ]
                         }
                     }
                 }
